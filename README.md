@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Performance Prediction System
 
 ## Project Title
@@ -71,3 +72,7 @@ The dataset used in this project is **synthetic** and generated for **educationa
 ---
 
 *This project is for educational purposes only.*
+=======
+# Student-Performance-Prediction-Mugabo
+Student-Performance-Prediction-Mugabo
+>>>>>>> 1e2467800098e9d1197b61303dd2e6400b255df0
